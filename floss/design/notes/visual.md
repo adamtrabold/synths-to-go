@@ -635,3 +635,34 @@ Rev 4 was a sharp extrusion.
 - HULL drawn honestly. Flat on the rear facet, angled by rolling forward onto the front facet, so the back rises. In that geometry, a press behind the ridge tips it back flat when it's angled, and a lower-row press tips it onto the angle when it's flat.
 - **Flag:** systems' table has those two loads the other way round; it reads as if its facets were mirrored. The kill and the ≈ 0.6 N figure stand either way.
 - Not yet done: the "every round" ask, i.e. earlier rounds and rejected concepts with the director's notes. This sheet covers round 3 only.
+
+---
+
+## 2026-12-02: round 4 sketch sheets, SILL made more distinctive (new visual seat)
+**Owner, verbatim (12:54):** "i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?" The bands are a possibility (CLAUDE.md item 5). Steer: director round 4 (A–E) and systems round 4 turn 1 in `jam-cathedral.md`. Owner riff still in force: every concept sketched, killed ones too, each with a director box (score / opinion / what I'd change).
+
+**Made (every PNG opened and checked):**
+- `concepts/r4-sketches.png` (sheet 1, live, 14 × 38.5 in): one row each for SILL (baseline), LEAN, SOLES, BAR, LEAN + SOLES. Each row: flat end view, tilted end view, an extra view (SILL / LEAN: flat 3/4; SOLES and LEAN + SOLES: the strapped-to-controller inset; BAR: from behind), the player-side 3/4 with the controller, a trade line, and a director box. At the bottom, a **thumbnail strip**: every outline filled black, flat and tilted.
+- `concepts/r4-sketches-killed.png` (sheet 2): C NOSING (end view with a 25 mm controller tucked, 5 mm lip, the 23 N wrist arrow), D2 SHOCK CORD (underside plan, the X crossing the bar's band), D3 BAR CLASP (end view, fits ≈ 95 deep only, dashed 84 deep falls out), E SPLIT SLAB (end view, front hinge, stay, harness through the hinge). Each with "killed because" and a director box.
+- `concepts/r4-lean/sketch.png`, `r4-rigged/sketch.png`, `r4-bar/sketch.png`, plus `how-it-looks-and-feels.md` in each.
+- **Code:** `concepts/_src/r4_sketch.py` (imports r2/r3). `python3 r4_sketch.py` from `_src`. Director text: write `_src/r4_director.json` with keys `SILL`, `LEAN`, `SOLES`, `BAR`, `LEAN + SOLES`, `C NOSING`, `D2 SHOCK CORD`, `D3 BAR CLASP`, `E SPLIT SLAB`, each `[score, opinion, change]`, and re-run.
+
+**Conventions on these sheets:** end views from the right end, player on the left, one scale on both sheets (frame `EVF`); no controller in the end views (it's in the 3/4); 3/4 from front-right, one scale; the controller set ≈ 32 mm in front (`KB_Y0 = -128`, was −96 in r3) so the front face and SOLES' loops show; **red = this round's move**.
+
+**Code gotcha:** `draw_mesh`'s visibility test flips normals using the mesh centroid, so a **concave section** (BAR's notch) draws a false silhouette across the plate. The BAR 3/4 uses the plain slab mesh and draws the step on the end face instead.
+
+**Draws (`secrets`):** "Do the words need changing?" + "theatre rigging". Used for SOLES: the bands are **the only colour on floss** (rigging is what's marked on a stage), and on anything he sees they're "bands", his word.
+
+**Honest reads (on the sheet too):**
+1. **Only LEAN changes the outline.** SOLES and BAR are SILL's black slab on the thumbnail strip.
+2. **LEAN tilted, from the player's 3/4, is close to SILL**; its flat 3/4 shows the rake better.
+3. **SOLES' distinctiveness is colour plus two loops at the front edge**, not shape.
+4. **BAR's signature faces away from the player.**
+5. **LEAN + SOLES reads best**: outline plus a visible line from the front. My pick, if the owner accepts the leaning back when flat.
+
+**Open:**
+1. Owner (systems' order): flat, may the back lean? · underside hold, keys facing floss? · silicone band as "stuff"?
+2. Director: is band colour a legitimate move (structure made visible) or decoration?
+3. Director: score all nine boxes via `r4_director.json`.
+
+**Next:** the director fills `r4_director.json`; I re-run the script; the sheets go to the owner with question 1.
