@@ -661,3 +661,43 @@ jobs.md is unchanged (rev 6 still fits).
 - **HULL killed:** window h·tanφ ≈ 2.8 (slab) / 4.5 (10 mm hull); restoring ≈ 17 N·mm; lower-row press rocks it at 0.6 N angled, a palm at 0.3 N; needs a detent.
 - Files: `concepts/r3-triangle/{how-it-works,coverage}.md`, `concepts/r3-hull/{how-it-works,coverage}.md`; jam round 3 turn 1. jobs.md unchanged.
 - **Open:** director: (b) vs (a), the angle, a HULL replacement. Eng: the plate-grille box, width fit, TEBM28 polar. Owner: options of both kinds (scope of 32).
+
+### 2026-12-02 round 4, turn 1: SILL more distinctive, A–E checked (new systems seat)
+**Took over the seat** from the notes above. **Owner 12:54** (verbatim in owner.md): "i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?" His bands are a possibility (CLAUDE.md 5). **Director's round 4 steer** gave five directions: A BAR, B LEAN, C NOSING, D RIGGED, E SPLIT. Kill on a second moving part or leftover space; recommend two.
+
+**Base:** D 105, T 35, one driver (option C, ≈ 120 cm³ in a ≈ 323 cm³ rear region, eng r3); h = T/2 = 17.5; SILL θ = asin(17.5/100) = 10.08°. Script `/tmp/r4/calc.py` (throwaway). Randomness: rock climbing + "Do nothing for as long as possible" → the feet are the straps.
+
+**Results [calc; 0.8 kg, COM mid ESTIMATES]:**
+- **B LEAN survives, recommended.**
+  - Parallelogram section; rake = θ; shift 35 tan θ = 6.2; 280 × 111.2 × 35.
+  - **The steer was self-contradictory:** to be plumb when tilted, the faces must rake *back* when flat.
+  - Tilted, the plate's front edge sits exactly over the front foot (no forward tip at any force); a press on the rear rim needs 127 N tilted, 62 N flat.
+  - Nothing is lost for ports or speaker. **Conflicts with owner 19:02 in the flat pose.**
+- **D1 RIGGED/SOLES survives, recommended.**
+  - Two silicone bands 20 × 2.5 at x 30–50 / 230–250, girth-hitched through back-face slots, hooked on front-face pegs, 1.5 proud between 1 mm ribs (no grooves: the floor under the cells is 2 mm). They are the feet.
+  - The bar is shortened to 156 (x 62–218); knuckles at 70 / 210; worst tilted side press 23 N.
+  - Strapping: keys face floss's base, so nothing crosses the keys.
+  - Stretch 19 % (84 × 11) to 56 % (105 × 25); clamp ≈ 30 N est.
+  - Controllers deeper than 105 overhang, and the band crosses 15 mm of their top.
+- **A BAR survives, third.**
+  - 245 × 17.5 × 5 lower back face; a 180° swing about its bottom-inner edge; θ 10.3°.
+  - Printed-metal corner caps carry the pin (≈ +95 g; quote needed).
+  - Invisible from the player's 3/4; the fifth jack is tight against the cap; can't combine with SOLES.
+- **Killed:**
+  - **C NOSING:** a 5 mm lip for 25 mm controllers; empty lip, D → 120; the wrist tips it at 23 N.
+  - **D2 cord/cleats:** more moves; crosses the bar; no better coverage.
+  - **D3 bar clasp:** one controller depth; needs a latch.
+  - **E SPLIT:** two joints; harness through the hinge; the gap breaks the ported box.
+- **Controller data:** K-Board C 325 × 84 × 11, 0.34 kg, USB-C, ABS/PC [chk: eng controller.md; tanotis]. Underside and socket position not published. MicroLab mk3 is 406 × 125 × 39 [chk Thomann/Arturia]: outside the slim range.
+
+**Coverage (rev 6):** LEAN, SOLES and BAR each support all 34 jobs. New weaknesses: LEAN 32 (19:02); SOLES 3 (underside hold / deep controllers / keys under load), 24 (end view = SILL); BAR 19, 24, 26, 34. jobs.md unchanged.
+
+**Files:** `concepts/r4-{lean,rigged,bar}/{how-it-works,coverage}.md`; `concepts/r4-{nosing,split}/how-it-works.md` (kill records); jam round 4 turn 1.
+
+**Open:**
+- **Director:** accept the LEAN correction; LEAN+SOLES as a combined column; BAR shown or only as a sketch.
+- **Eng:** box placement in a sheared section; band force-elongation (pick a silicone band with a published curve); knuckles inboard; the A cap vs the jack row; printed-metal quote; mass/COM.
+- **Owner (one at a time):** (1) may the back lean when flat (19:02); (2) underside hold with the keys facing floss (job 3's "by its ends" is ours); (3) is a band "stuff".
+- **jobs.md:** if he says yes to (2), job 3 becomes "held by its ends or its underside, nothing across its keys", superseding the pending SHOE wording.
+
+**Next:** visual draws the round 4 sheet; the director scores it; I re-check coverage against the sketches.

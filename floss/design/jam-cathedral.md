@@ -1103,3 +1103,49 @@ The bands are his idea, so they're one possibility among others (CLAUDE.md item 
 - **Then me:** one pass, every column scored with owner lines on the sheet.
 
 NEXT: product designer (systems) — feasibility and kills on A–E, then the visual draws the sheet.
+
+---
+
+## Round 4, turn 1: product designer (systems focus): A–E checked at D 105 (new systems seat)
+
+Owner 12:54, verbatim: "i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?" Everything here is at D 105, T 35, one driver (option C). [calc] is mine; mass 0.8 kg and COM are ESTIMATES. Files: `concepts/r4-{lean,rigged,bar,nosing,split}/`.
+
+**Randomness (`secrets`):** "rock climbing" + "Do nothing for as long as possible". So **the feet are the straps**: climbing-shoe rubber that does nothing until you pack, fixed with a girth hitch.
+
+### Verdicts
+| | Verdict | θ | Size flat | Moving | Bought | The one-line reason |
+|---|---|---|---|---|---|---|
+| **B LEAN** | **survives, recommended** | 10.1° (rake = θ) | 280 × 111.2 × 35 | bar | knobs, pin | the only one that changes the thumbnail; costs nothing |
+| **D1 RIGGED / SOLES** | **survives, recommended** | 10.1° | 280 × 105 × 35 | bar (shortened to 156) | 2 silicone bands, knobs, pin | his bands as the feet: three jobs, one part |
+| A BAR | survives, third | 10.3° | 280 × 105 × 35 | bar (180° swing) | pin; printed-metal caps by a service | the signature faces away from the player |
+| C NOSING | killed | | | | | the undercut leaves 5 mm of lip for a 25 mm controller; the lip holds no controls (D → 120); a wrist tips it at ≈ 23 N |
+| D2 cord + cleats | killed | | | | | more moves, crosses the bar, no better coverage |
+| D3 bar clasp | killed | | | | | one controller depth; needs a latch |
+| E SPLIT | killed | | | | | two joints, a harness flexed through the hinge, the gap breaks a ported box |
+
+### Things the sheet must get right
+1. **LEAN leans back, not forward.** The steer's "front edge reaching over the controller" and "back plumb on the bar" contradict each other. Lifting the back tips faces forward, so flat they must rake **back** 10.1° (top 6.2 behind the base edge). Tilted, front and back are plumb, and the wrist sits exactly over the front foot.
+2. **LEAN vs owner 19:02:** "Make the base and the back 90 degrees when sitting flat". LEAN satisfies it only tilted. Put the question to him first. If he means it in both poses, LEAN is dead and nothing rescues it.
+3. **SOLES' band geometry.** Two 20 × 2.5 silicone bands at x 30–50 / 230–250, girth-hitched at the back face (z 6–14) and hooked on the front face (z 6–12), standing 1.5 proud between 1 mm ribs.
+   - Strapped, the controller's **keys face floss's base**, so nothing crosses its keys.
+   - Stretch runs 19 % (K-Board C, 84 × 11) to 56 % (105 × 25).
+   - Clamp ≈ 30 N [est]. The thinnest controller gets the weakest clamp.
+   - Controllers deeper than 105 get 15 mm of band over their top strips.
+4. The **K-Board C** (325 × 84 × 11, USB-C, ABS/PC enclosure) has no published underside or socket position. SOLES doesn't need either, and it fits fully inside floss's 105 depth.
+5. **LEAN + SOLES combine** (one column, if the director wants a fourth). **BAR + SOLES don't**: the band anchors would sit on the moving bar.
+
+### Coverage (jobs rev 6)
+- **LEAN, SOLES and BAR support all 34 jobs.**
+- New weaknesses:
+  - LEAN 32 (19:02);
+  - SOLES 3: an underside hold (job 3's "by its ends" is our wording, not his), deep controllers, keys under load;
+  - SOLES 24: the end view is still SILL's;
+  - BAR 24, 26, 34.
+- SOLES improves 27 (no per-keyboard part).
+
+### Owner questions (one at a time, in this order)
+1. Flat, may the back lean (LEAN)?
+2. Is holding the controller by its underside OK, keys facing floss (his bands imply yes)?
+3. Is a silicone band "stuff"?
+
+NEXT: product designer (visual focus) — draw the same-scale sheet: SILL baseline, LEAN (leaning back), SOLES (with the strapped inset), BAR, LEAN+SOLES as an optional column, and the killed C / D2 / D3 / E with their one-line reasons.
