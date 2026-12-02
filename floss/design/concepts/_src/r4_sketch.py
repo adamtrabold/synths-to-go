@@ -415,19 +415,19 @@ def director():
     return json.load(open(p)) if os.path.exists(p) else {}
 
 
-def director_box(fig, D_, key, bx, by, bw, bh, wrap=70, fs=12.5, hfs=13):
+def director_box(fig, D_, key, bx, by, bw, bh, wrap=78, fs=11.2, hfs=12):
     fig.patches.append(plt.Rectangle((bx, by), bw, bh, transform=fig.transFigure, fill=False,
                                      ec=SOFT, lw=1.2, ls=(0, (4, 3))))
     t = D_.get(key, ["[pending]", "[pending]", "[pending]"])
     H = fig.get_size_inches()[1]
     line = (fs*1.25/72)/H
-    yy = by + bh - 0.12/H
+    yy = by + bh - 0.08/H
     for k, v in (("Director's score", t[0]), ("Opinion", t[1]), ("What I'd change", t[2])):
         fig.text(bx + 0.008, yy, f"{k}", fontsize=hfs, weight="bold", color=INK, va="top")
         wl = textwrap.wrap(str(v), wrap) or [str(v)]
         fig.text(bx + 0.008, yy - line*1.05, "\n".join(wl), fontsize=fs,
                  color=INK if v != "[pending]" else SOFT, va="top", linespacing=1.2)
-        yy -= line*1.05 + line*1.2*len(wl) + 0.06/H
+        yy -= line*1.0 + line*1.2*len(wl) + 0.03/H
 
 
 # ------------------------------------------------------------------ sheet 1
@@ -481,7 +481,7 @@ def sheet_live(path):
         ax.text(0.03, 0.97, "playing, ≈ 10°", transform=ax.transAxes, fontsize=12, color=SOFT, va="top")
         fig.text(0.575, fy(iy + 0.05), textwrap.fill(trade, 52), fontsize=13.2, color=INK, va="top",
                  linespacing=1.3)
-        director_box(fig, Dj, nm, 0.57, fy(iy + ih), 0.415, 1.75/Hi, wrap=58, fs=12, hfs=12.5)
+        director_box(fig, Dj, nm, 0.57, fy(iy + ih), 0.415, 1.98/Hi, wrap=66, fs=10.6, hfs=11.5)
         if i < len(LIVE) - 1:
             fig.add_artist(plt.Line2D([0.03, 0.97], [fy(y0 + RH - 0.12)]*2, color="#d8d0c3", lw=1.2))
     # thumbnail strip

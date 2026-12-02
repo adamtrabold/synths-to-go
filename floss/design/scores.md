@@ -210,3 +210,77 @@ Judged from `concepts/r3-sketches.png` (2 × 2, same scale), `r3-triangle/sketch
 **What keeps blocking a 9:** leftover face area, again. When a form is set by the driver rather than the controls (EASEL rev 1, now TRIANGLE), the plate grows past the controls and the empty field shows. The fix that worked for EASEL is to let the controls set the plate, or fill the plate the driver forces with the controls. The low slot is still open: HULL failed on physics, and no distinctive low one-piece answer exists yet.
 
 **Changed since the last score?** TRIANGLE and HULL: first scores. EASEL and SILL: no change.
+
+## Round 4: SILL made more distinctive (2026-12-02, director, new seat)
+Judged from `concepts/r4-sketches.png` (five live rows plus the filled-outline thumbnail strip) and `r4-sketches-killed.png`, plus the how-it-works / how-it-looks-and-feels / coverage files in `r4-lean/`, `r4-rigged/`, `r4-bar/`, and the kill records `r4-nosing/`, `r4-split/`.
+
+**Owner, verbatim (12:54):** "i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?"
+
+**Owner lines:** `concepts/_src/r4_director.json`.
+
+### Scores
+| Concept | Score |
+|---|---|
+| SILL | **8** (held; unchanged) |
+| LEAN | **7** |
+| SOLES (bands) | **7** |
+| BAR | **6** (replace / drop) |
+| LEAN + SOLES | **8** |
+| C NOSING, D2 SHOCK CORD, D3 BAR CLASP, E SPLIT SLAB | killed (I agree with all four kills) |
+
+**No 9s.**
+
+### Likely owner objections
+1. **LEAN's back leans when flat.** His 19:02 words: "I don’t like the angle on the back when laying flat. Make the base and the back 90 degrees when sitting flat". It's the same picture he turned down on GNOMON. **Very likely.** That's why LEAN and LEAN + SOLES sit under 9. (Asked; no answer yet.) My steer caused part of this: I asked for the front to reach over the controller and the back to be plumb when tilted, which can't both be true. Systems corrected it.
+2. **The bands don't change the shape.** The thumbnail strip shows SOLES's outline as SILL's. His question was "more distinctive". Likely.
+3. **Packed, floss's base sits on the keys** (≈ 1–2 N per key, possible held-down mini keys). Possible. Job 3's "never across its keys" was our wording, not his. Ask.
+4. **BAR's signature faces away from the player**, and the 180° swing from behind is clumsy. Likely, at a glance.
+5. Bands as an accessory or a consumable. Possible; silicone and the girth hitch make them as replaceable as a watch strap.
+
+### Ruling: band colour
+**Allowed. It's structure made visible, not decoration, under conditions:**
+- the bands are the feet and the carry, and the colour marks the only parts you handle to pack;
+- **use the family's one red (DEPTH's hero knob), not a new accent.** "The only colour on floss" is wrong as written: the red knob is already there. The bands and the hero knob share the one colour;
+- no other part picks the colour up to match.
+
+**It earns no distinctiveness credit in the score.** Colour vanishes at the thumbnail size where the shape is judged (visual's own strip), and he asked how to make SILL more distinctive, which means shape. The colour is his to choose, since the bands are swappable.
+
+### Fixes
+**LEAN (7) → rake only the front face ("LEAN-F").**
+- Flat, the back is square to the base (his 19:02 rule holds) and the front face leans back 10°, like a lectern's front.
+- Tilted, the front stands plumb (from the player's side, a dead-vertical front with a sloped lid) and the back leans as SILL's does.
+- The outline still changes at thumbnail size: one raked face instead of two.
+- It costs ≈ 3 % of the section (a 35 × 6.2 triangle).
+- Systems: check the stack clearance at the front-top and the host port on a raked face.
+- If he answers that the flat lean is fine, keep the full parallelogram. It's the stronger shape, and that's his call.
+
+**SOLES (7):**
+1. Use it as the carry for whichever shape wins, not as a shape concept.
+2. Bands in the family red, per the ruling.
+3. Ask him the underside-hold question (keys facing floss) before more work.
+4. Pick the band from a published force/stretch curve, the thin-controller clamp first.
+
+**LEAN + SOLES (8):**
+1. LEAN-F, as above. This is the path to 9.
+2. The bands in the family red.
+3. The hook pegs drawn flush, so the front face stays calm (visual's open point 3).
+4. Restate the bar at 156 with the 23 N side-tip on the trade line.
+
+**BAR (6): drop it.**
+- It can't reach 9: from the player's side it's SILL plus a step.
+- The printed-metal caps add cost and ≈ 95 g.
+- It blocks the bands, because the back face is the moving bar.
+- The caps idea can carry over to whichever shape wins, if the pin needs a home.
+
+**SILL (8):** held, unchanged. It stays the calm reference.
+
+### What keeps blocking a 9 (rounds 2–4)
+**Distinctive vs his own geometry rules.**
+- With all controls in one plane and a flat pose wanted, the only free variable that shows at thumbnail size is the end section.
+- He has ruled on that section face by face: base ⟂ back, CATHEDRAL's softness, no upright pose.
+- So every move that changes the outline collides with a rule (LEAN), and every move that respects the rules shows only in detail (bands, BAR's strip, colour), which vanishes at thumbnail size.
+
+**Why it keeps happening:** we've been treating distinctiveness as a bigger move, when the room left is a precise move inside his rules. LEAN-F is the first one aimed at that gap: it changes the outline using only a face he hasn't ruled on (the front).
+
+### Did the work change?
+SILL: no, so its score is held. Everything else is new this round.

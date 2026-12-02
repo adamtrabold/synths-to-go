@@ -787,3 +787,28 @@ I took the seat here. Everything above is history, kept for consistency; I don't
 3. Me: one scoring pass with owner lines.
 
 **SILL baseline stays 8** unless the work changes.
+
+# Round 4 scored (2026-12-02)
+- **Scores:**
+  - SILL 8 (held, unchanged);
+  - LEAN 7;
+  - SOLES (bands) 7;
+  - BAR 6 (drop);
+  - **LEAN + SOLES 8** (the best of the round);
+  - NOSING, SHOCK CORD, BAR CLASP and SPLIT SLAB killed (kills agreed).
+- No 9s. Owner lines are in `concepts/_src/r4_director.json`.
+- **My steer error:** I asked LEAN to reach forward when flat and stand plumb when tilted, which is impossible. Systems corrected it: the faces lean back when flat.
+- **Main objection:** LEAN's back isn't square to the base when flat. His 19:02 words say exactly that. The coordinator has asked him; no answer yet.
+- **Fix I proposed: LEAN-F.** Only the front face rakes 10°. Flat, the back is square (his rule); tilted, the front is plumb. The outline still changes.
+- **Band colour ruled:** structure made visible, allowed, in the family red only (the DEPTH knob is already red, so "the only colour" is wrong). It earns no distinctiveness credit, because it vanishes at thumbnail size.
+- **Visual's pick, LEAN + SOLES:** I agree it's the strongest row, but at 8, not 9.
+- **Blocker across rounds:** distinctiveness vs his rules on the end section. Bigger moves hit his rules; moves that respect them only show in detail. Aim for precise moves on the faces he hasn't ruled on (the front).
+- **Open, one at a time:**
+  1. The flat lean (asked);
+  2. holding the controller by its underside, keys facing floss (job 3 was our wording);
+  3. whether bands count as "stuff";
+  4. end speakers.
+- **Next:**
+  - If he accepts the flat lean, LEAN + SOLES with the red bands goes up for re-score.
+  - If not, systems and visual do LEAN-F + bands, and I re-score.
+  - Either way, BAR is dropped; its caps idea is available as the pin's home.

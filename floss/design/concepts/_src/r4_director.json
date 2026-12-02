@@ -1,0 +1,47 @@
+{
+  "SILL": [
+    "8",
+    "Still the calmest: CATHEDRAL's soft slab with a flip-down bar. Unchanged, so it stays the reference.",
+    "1. Nothing. It's the baseline the others are judged against."
+  ],
+  "LEAN": [
+    "7",
+    "The only one whose outline changes: flat it leans back, tilted it stands plumb. But flat, the back isn't square to the base, which you turned down before.",
+    "1. Lean only the front face, so the back stays square when flat. 2. Keep the full lean only if you say the flat lean is fine."
+  ],
+  "SOLES": [
+    "7",
+    "Your bands as the feet and the carry: one part, three jobs. Good carry, but from the end it's still SILL's shape.",
+    "1. Use the bands as the carry on whichever shape wins. 2. Bands in floss's one red, like the hero knob."
+  ],
+  "BAR": [
+    "6",
+    "The bar becomes half the back face. But you'd only see it from behind, and it can't take the bands.",
+    "1. Drop it."
+  ],
+  "LEAN + SOLES": [
+    "8",
+    "The best of the round: a new outline plus your bands. It's held under 9 by the same leaning back as LEAN.",
+    "1. Lean only the front face. 2. Bands in floss's one red. 3. Hooks flush on the front."
+  ],
+  "C NOSING": [
+    "killed",
+    "A window-sill lip over the controller. Only 5 mm of lip is left, it grows floss, and a wrist on it tips floss over.",
+    "1. Nothing; dropped."
+  ],
+  "D2 SHOCK CORD": [
+    "killed",
+    "Cord laced under floss. More steps and loose ends than the bands, and it gets in the bar's way.",
+    "1. Nothing; the bands do it better."
+  ],
+  "D3 BAR CLASP": [
+    "killed",
+    "The bar swings round to hook the controller. It fits one keyboard size and needs a latch.",
+    "1. Nothing; dropped."
+  ],
+  "E SPLIT SLAB": [
+    "killed",
+    "The top half lifts like a typewriter lid. Two joints, wires bending every session, and it looks propped.",
+    "1. Nothing; dropped."
+  ]
+}
