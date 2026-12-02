@@ -730,3 +730,8 @@ Recorded as: quick sketches of every idea killed before it was drawn (HANDLE, TR
 > I still want to see sketches of failed ideas in this design buds riff
 
 Recorded as: part of this concepting riff: failed/killed ideas are always sketched and shown, with why they failed.
+
+## 2026-12-02 12:54 (chat): back to SILL
+> i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?
+
+Recorded as: SILL is liked. His idea (a possibility, CLAUDE.md item 5): elastic bands on the back that stretch around a controller to attach it. Next round: **ways to make SILL more distinctive** while keeping what he likes about it.
