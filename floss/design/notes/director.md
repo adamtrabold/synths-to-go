@@ -732,3 +732,58 @@ Distinctive vs calm. EASEL escaped through the pose. The low slot keeps convergi
 - **Owner lines JSON:** `concepts/_src/r3_director.json`.
 - **Open:** the low slot has no distinctive one-piece answer (LOW GNOMON = SILL, HULL = physics). If he wants another low option, a new principle is needed (one moving or second part allowed, earning its place). Ask him rather than force one.
 - **Next:** the owner reacts to round 3. If TRIANGLE is liked, systems and visual do the 3-row fix and I re-score.
+
+---
+
+# Director handover 3: new seat, round 4 steer (2026-12-02)
+I took the seat here. Everything above is history, kept for consistency; I don't defend its scores.
+
+## Read
+`PRINCIPLES.md`, `floss/REQUIREMENTS.md`, `CLAUDE.md`, `design/owner.md` from 15:15 on (verbatim), the notes above (late sections in full), `scores.md` (rounds 2–3), SILL's how-it-works / how-it-looks-and-feels, and the images `r2-sill/sheet.png` and `r3-sketches.png`.
+
+## Owner, verbatim (2026-12-02 12:54)
+"i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?"
+
+## Calibration
+- **SILL is liked as an idea.** His "not distinctive enough" (20:27) now reads as "push SILL", not "replace SILL".
+- The round 3 line "nothing that keeps it SILL fixes that" was too absolute. He's asking exactly how.
+- The bands are his possibility, not an anchor.
+- Process stands: every round goes to him as line sketches with score, opinion and changes on the sheet, killed ideas included. Ask him one question at a time.
+
+## Must survive
+- One arrangement, flat or ≈ 10° on one flip-down bar (h = T/2).
+- CATHEDRAL's soft slab, framed plate, end grain.
+- It packs as the slab, with nothing outside the outline.
+- Calm.
+- One speaker.
+
+## Draws (SystemRandom)
+"Abandon normal instruments", "Give way to your worst impulse", typewriters, sailing rigging.
+
+## Directions given (jam-cathedral.md, round 4 steer)
+- **A. The bar is the signature:** the lower half of the back face, visible, flips to become the leg; printed-metal end caps as a sub-option.
+- **B. LEAN:** a parallelogram end view raked at the tilt angle, so the back is vertical when tilted (his 19:02 rule).
+- **C. NOSING:** the window-sill section, with a front lip wrist rest and an undercut that the controller tucks under.
+- **D. RIGGED:** the attachment as identity. His bands in grooves (possibly doubling as the feet), shock cord and cleats, or the bar as a clasp.
+- **E. SPLIT SLAB:** the wild card; kill it fast.
+
+## My early lean (be hard on it)
+**B and A**, because they change the thumbnail and they are the structure. D could combine with any winner, since attachment and silhouette are separate axes. Score D both as a concept and as an add-on.
+
+## Risks to watch
+- Adding things to fake distinctiveness (the recurring failure).
+- B reading as skewed.
+- C growing.
+- D looking like an accessory.
+
+## Open questions for the owner (one at a time, later)
+- Is a bought steel pin "stuff"?
+- Bands, which perish: acceptable?
+- End speakers: still unanswered.
+
+## Next
+1. Systems: feasibility and kills.
+2. Visual: the same-scale sheet with SILL as baseline.
+3. Me: one scoring pass with owner lines.
+
+**SILL baseline stays 8** unless the work changes.

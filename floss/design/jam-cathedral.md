@@ -1052,3 +1052,54 @@ Owner, verbatim: "I want options. Do one that’s a triangle too"; "The end view
 Director's calls: (b) vs (a); 45° vs 55–60° (narrower, taller); the grille between the half-groups; a low option to replace HULL, if any.
 
 NEXT: design director — rule on TRIANGLE (b) at 45° and accept HULL's kill (decide whether the low slot needs another idea or SILL stands alone); then visual draws the sheet (EASEL rev 2.4, SILL, TRIANGLE).
+
+---
+
+## Round 4 steer: design director (new seat): SILL, more distinctive (2026-12-02)
+
+**Owner, verbatim (12:54):** "i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?"
+
+The bands are his idea, so they're one possibility among others (CLAUDE.md item 5). The case is printed "except for knobs and stuff", so a bought elastic band counts as "stuff"; anything rigid is printed (metal printing allowed).
+
+### What must survive (what he likes in SILL)
+- **One arrangement, flat or ≈ 10°.** One flip-down bar, h = T/2, and the angle comes from the slab's own thickness. The panel is identical in both states, and the labels read one way up.
+- **CATHEDRAL's soft slab:** framed plate, n 5 plan corners, eased edges, end grain with the port mouth. Calm, square faces against the table.
+- **It packs as the slab itself.** Nothing hangs outside the outline in the bag, and the bar is the only part that moves.
+- **One speaker,** the single grille at the output end.
+
+**Don't fix it by adding things.** Every earlier "distinctive" attempt failed by adding a mechanism, an appendage or dressed space (CRADLE, PLINTH, HANDLE, LOW GNOMON). The move must be **one strong move of form that is also structure**. Test: you can recognise it at thumbnail size from the end view or from the player's 3/4.
+
+### Draws (SystemRandom)
+"Abandon normal instruments" · "Give way to your worst impulse" · typewriters · sailing rigging.
+
+### Directions: five, differing in kind
+
+**A. THE BAR IS THE SIGNATURE (the bar itself).** Typewriter draw: the paper bail is a bar you see, and seeing it tells you what it does. Today SILL hides its one idea underneath. Instead, **the bar is the lower half of the back face** (T/2 tall, full width), in a different printed material (bronze-printed metal, or a contrasting print). From the end view and the back you see one line across the slab at half its height. Flip it down and the line becomes the leg. The thing you see is the thing that moves, and the leg no longer reads as a spindly afterthought because it was always part of the outline. Sub-option: printed-metal end caps carry the pin, so the bar runs the full 280 between them. The caps carry the hinge, put mass low and guard the corners: structure, not trim.
+
+**B. LEAN (silhouette).** The end view is a **parallelogram**, not a rectangle: the front and back faces both rake at the tilt angle (≈ 10°). Flat, it reads as a slab leaning forward, its front edge reaching over the controller. On the bar, **the back face goes dead vertical and square to the table**, his 19:02 rule ("make the base and the back 90 degrees"), landing exactly in the pose he prefers. The rake is derived from the bar, never picked. This is the only direction that changes the thumbnail silhouette itself. Watch for it reading as "skewed" rather than "leaning"; soft corners at family radii.
+
+**C. NOSING (section).** From window joinery, the real sill: the front of the slab is a **nosing**, a rounded lip that overhangs the base by ≈ 10–15 with a drip-groove undercut beneath. The lip is the wrist rest; the undercut is the shadow line that makes the slab float; and **the controller's back edge tucks under the nosing**, so module and keyboard read as one object when played. The front foot sits back inside the undercut. In the end view it's a slab with a bull-nose front and the bar at the back: two different ends, one in front, one behind. Systems: check controller heights (≈ 11–25) against the undercut, in both poses.
+
+**D. RIGGED (how the keyboard attaches).** Sailing draw: on a boat the rigging is visible, and it's the character. Make the attachment the identity, structurally. Possibilities to compare, his among them:
+  1. **His bands:** two wide elastic bands anchored at the back. They stretch around the controller held under the slab and hook at the front underside. The bands sit in **grooves that are the slab's only lines** (they locate the bands and keep them clear of the plate). The question is whether the bands also serve as the feet / grip strips in play, giving one part three jobs.
+  2. **Shock cord and printed cleats:** one length of bungee laced through cleats under the slab, criss-crossing the controller like a kayak's deck lines. It fits any controller size, which matches "not reliant on a single model".
+  3. **The bar as the clasp:** the bar swings to 180° and hooks over the far edge of the controller under the slab, so one part is flush, leg and clasp. Kill it if it needs a second hinge or a latch.
+  4. SHOE / loose stay as the baseline.
+  Rule: nothing crosses the plate or the keys (job 3); packed, the kit is still one calm block.
+
+**E. SPLIT SLAB (wild card, from "give way to your worst impulse" × typewriter lid).** The worst impulse is to make the whole lower half the bar. The slab is two layers along HULL's surviving glaze line: the base stays on the table and the plate-layer hinges at the front, propping to ≈ 10° on a short stay. Tilted, the end view opens like a typewriter lid, with a dark gap between the layers that holds the speaker's air or the port. **Kill it fast** if it needs more than one hinge, puts a cable through the hinge that flexes in daily use, or looks propped. It's here to bracket the range, not because I expect it to win.
+
+### Expected owner objections to plan for
+- A: printed metal cost and weight; is the pin "stuff"?
+- B: a skewed or unstable read.
+- C: it gets bigger, and the lip collides with tall controllers.
+- D: bands perish and look like an accessory; cleats look technical.
+- E: complexity.
+- All: losing SILL's calm.
+
+### Who does what next
+- **Product designer (systems focus), first.** For A–E: geometry at D 105, the angle derived (each keeps h = T/2 unless the form gives a better derived number), stability flat and tilted, what the speaker and ports lose, the parts (mark bought "stuff" vs printed). For D, the band and cord geometry across a 11–25 mm controller range, and whether the bands can be the feet. Kill anything that adds a second moving part or leaves a leftover, and say why in one line. Recommend the two strongest.
+- **Product designer (visual focus), then.** One same-scale line-sketch sheet: SILL (round 2) as the baseline column, then each survivor, each with flat and tilted end views plus one player-side 3/4 with the controller, and a small attachment inset for D's options. Killed directions get a sketch too, with a one-line reason (owner rule: failed ideas are shown). Leave the score / opinion / change box under each for me.
+- **Then me:** one pass, every column scored with owner lines on the sheet.
+
+NEXT: product designer (systems) — feasibility and kills on A–E, then the visual draws the sheet.
