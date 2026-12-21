@@ -1,8 +1,9 @@
 # Building and checking: from a fresh clone to everything built
 
 **Verified on** 2026-12-21: the site build (§3) and the layout checks (§4) run on a fresh clone of
-`main` at `88390ab`, with Python 3.13, Pillow 13.0.0, numpy 2.5.3 and Python-Markdown 3.11. Not run: publishing
-(§6), the circuit simulations and the concept renders.
+`main` at `88390ab`, with Python 3.13, Pillow 13.0.0, numpy 2.5.3 and Python-Markdown 3.11. Publishing (§6) was
+run from a fresh clone at `7c7c146` (`gh-pages` `72d947e`). Not run: the circuit simulations and the
+concept renders.
 
 Related: [`STANDARDS.md`](STANDARDS.md) · [`PROCESS.md`](PROCESS.md) · [`LOG.md`](LOG.md) ·
 [`BACKLOG.md`](BACKLOG.md).

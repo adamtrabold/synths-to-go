@@ -7,6 +7,12 @@ Earlier history is in `git log`, `design/owner.md` and the team notes.
 
 ---
 
+## 2026-12-21 — Publish the site (gh-pages `72d947e`, built from `7c7c146`)
+- **What:** rebuilt and published the site from a fresh clone; the last build was from `2e30f0e`.
+- **Why:** the site is where he sees the work.
+- **Owner:** housekeeping `DECISIONS.md` 2026-12-21 ("Agents can land and publish freely"); `site/design/owner.md` 2026-11-13 (sessions rebuild and push after changes).
+- **Proof:** `gh-pages` holds 260 files: `.nojekyll`, `index.html`, `media/` (jpg, wav, `vendor/lightbox.js`). No `notes/` files, `NOTES.md`, Markdown or PDFs.
+
 ## 2026-12-21 — Adopt the house rules
 - **What:** added `docs/HOUSE-RULES.md` and the project records in `docs/`; `HANDOFF.md` now points to the design-buds skill in place of the old "only 9 or higher" line, and to GIT-4/GIT-5 for publishing.
 - **Why:** one set of working rules across his projects; the 9-only line was out of date.
