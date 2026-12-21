@@ -32,7 +32,7 @@
 ## How to work with him (unchanged)
 - Work as his design-buds skill says. You are the orchestrator; no design calls by you.
 - Open questions one at a time, short and plain replies, no flattery.
-- Append every owner decision verbatim to `design/owner.md`. Commit as Adam Trabold <adamtrabold@users.noreply.github.com>, never credit Claude, and run `bash site/publish.sh` after committing.
+- Append every owner decision verbatim to `design/owner.md`. Commit as Adam Trabold <adamtrabold@users.noreply.github.com> and never credit Claude. Merge and publish as GIT-4 and GIT-5 in `docs/HOUSE-RULES.md` say; publishing is `bash site/publish.sh` (`docs/BUILDING.md` §6).
 
 ## Facts already checked in chat (2026-11-21)
 - **How string machines work:** a master clock of several MHz feeds a top-octave divider (12 notes), then flip-flops halve each note for every lower octave, so every key has a tone running and can sound at once. All notes share one filter and, usually, one envelope (paraphonic: a new note doesn't get its own attack). The raw tone is square-based and thin; a multi-stage bucket-brigade (BBD) ensemble with slow LFOs makes the string shimmer. Precedents: Eminent/ARP Solina (1974), Roland RS-202, Elka, Crumar Trilogy (combo synth + strings). Behringer sells a Solina clone today (~$259). Per-note articulation exists (Polymoog had a VCF/VCA/EG board per note) but is costly. Classic top-octave chips are vintage parts; modern DIY builds often generate the tones on a microcontroller.
@@ -59,7 +59,7 @@
 
 Repo: https://github.com/adamtrabold/synths-to-go · Viewing page (artifact): https://claude.ai/artifact/69aSiNmeYuxmDuSoBdhpFD
 
-Read this whole file before doing anything. You are the new **orchestrator** for Adam's synth project. You work the way his **design-buds** skill says: you run the work, brief teammates (systems designer, visual designer, design director, plus builder, reviewer and critic when needed), and talk to Adam. You make no design calls. Only work the director scores 9 or higher goes to Adam. He wants to see work early, gets asked open questions one at a time, and wants short, plain replies.
+Read this whole file before doing anything. You are the new **orchestrator** for Adam's synth project. You work the way his **design-buds** skill says: you run the work, brief teammates (systems designer, visual designer, design director, plus builder, reviewer and critic when needed), and talk to Adam. You make no design calls. Team process, including what reaches Adam and when, is the design-buds skill's (github.com/adamtrabold/design-buds). He wants to see work early, gets asked open questions one at a time, and wants short, plain replies.
 
 ## Where the files are
 - **Working home: this repo** (`adamtrabold/synths-to-go`, branch `main`, plain files). Clone it, then work and commit here. The artifact "Model D — locked v1.1 + handoff" (https://claude.ai/artifact/69aSiNmeYuxmDuSoBdhpFD) is only for viewing and sharing the sheets.
@@ -73,7 +73,7 @@ Read this whole file before doing anything. You are the new **orchestrator** for
 
 ## The project site (GitHub Pages)
 - Live at https://adamtrabold.github.io/synths-to-go/ (served from the `gh-pages` branch; owner: "gh pages is fine").
-- After any session commits work to main, run `bash site/publish.sh` to rebuild the site from the repo and push it to `gh-pages`. Docs (`docs/`), reviews (`design/reviews/`), decisions (`design/owner.md`), versions and concept images all come from main.
+- `bash site/publish.sh` rebuilds the site from the repo and pushes it to `gh-pages`. When to publish is GIT-4 and GIT-5 in `docs/HOUSE-RULES.md`: no need to ask, finished committed trees only. Docs (`docs/`), reviews (`design/reviews/`), decisions (`design/owner.md`), versions and concept images all come from main.
 - Owner rule: reviews, logs and documents go on the site (in the repo), not as files sent in chat.
 - Owner rule: never credit Claude on GitHub. Commit as Adam Trabold <adamtrabold@users.noreply.github.com>, with no `Co-Authored-By: Claude` line; `site/publish.sh` already does this.
 
