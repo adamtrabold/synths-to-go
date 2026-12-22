@@ -666,3 +666,35 @@ Rev 4 was a sharp extrusion.
 3. Director: score all nine boxes via `r4_director.json`.
 
 **Next:** the director fills `r4_director.json`; I re-run the script; the sheets go to the owner with question 1.
+
+---
+
+## 2026-12-21: round 5 sketches, SILL + bands (new visual seat)
+**Owner, verbatim (22:19):** "I still think sill is the most obvious but maybe the bar that comes out isn’t the full length so the bands can sit outside of them and not intersect". This is a possibility, not a decision (CLAUDE.md item 5). The owner's riff is still in force: every concept is sketched, killed ones too, each with a director box.
+
+**Made (every PNG opened and checked; director boxes grow to fit their text, tested with long dummy text):**
+- `concepts/r5-sketches.png` (14 in wide; height set by the content, two-pass):
+  1. **SILL + BANDS** (main):
+     - flat end, tilted end, and packed on a controller;
+     - **from behind, tilted**: an elevation showing band | 12 | bar 156 | 12 | band, with dimension arrows, which makes the never-crossing relationship plain;
+     - **underneath, flat**: the folded bar in its recess between the two band strips;
+     - the player-side 3/4 with the controller, the trade text, and a director box.
+  2. **OUTRIGGERS** (variant, his idea inverted): short legs at the back corners (x 22–50, 230–258), bands inboard (x 85–105, 175–195), four corner pads (2 proud), so the bands aren't the feet. Same views, smaller. Inboard bands are dashed in the end views.
+  3. **SLEEVE** (variant, killed): band ends fixed both sides, with the controller slid in endwise. Front elevation and packed end view, "killed because", and a director box.
+  4. **SILL** (round-2 reference): end views, a small 3/4, and a thumbnail-check note.
+- `concepts/r5-sill-bands/sketch.png` and `how-it-looks-and-feels.md`.
+- **Code:** `concepts/_src/r5_sketch.py` (imports r4). Run `python3 r5_sketch.py`. Director text goes in `_src/r5_director.json`, keys `SILL + BANDS`, `OUTRIGGERS`, `SLEEVE`, `SILL`, each `[score, opinion, change]`. The new `dbox()` sizes the box to its text and returns its bottom. Layout flows in inches.
+
+**Draws (`secrets`):** "Consider transitions" and "Mute and continue"; "luggage" and "japanese joinery". "Consider transitions" gave SLEEVE (can the band's switch from feet to carry vanish?). It can't: grip and slide want opposite surfaces.
+
+**Honest reads (on the sheet):**
+1. **None of the three changes the end outline**; all fill to SILL's slab. This round is about placement, not shape. The director has already said colour earns no distinctiveness credit.
+2. **SILL + BANDS** answers his request exactly. It costs side-tip margin (≈ 23 N vs ≈ 156 N, systems r4).
+3. **OUTRIGGERS** is the stable one, but it adds a second moving leg and takes the feet job away from the bands. Its legs aren't visible from the player's side.
+
+**Open:**
+1. Systems: OUTRIGGERS' tip forces (my claims are qualitative) and a linking rod.
+2. Owner: the underside hold, with keys facing floss (pending since round 4).
+3. Director: fill `r5_director.json`, then re-run.
+
+**Next:** the director scores; I re-run; the sheet goes to the owner.

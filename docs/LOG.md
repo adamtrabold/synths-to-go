@@ -24,3 +24,9 @@ Earlier history is in `git log`, `design/owner.md` and the team notes.
 - **Why:** he keeps SILL as the lead shape and wants the bands clear of the bar.
 - **Owner:** `design/owner.md` 2026-12-21 22:19.
 - **Proof:** records only.
+
+## 2026-12-21 — floss: round 5 sketches (SILL + bands)
+- **What:** `floss/design/concepts/r5-sketches.png` (SILL + BANDS, OUTRIGGERS, SLEEVE killed, SILL reference), `r5-sill-bands/`, `_src/r5_sketch.py`; director boxes pending.
+- **Why:** Adam's 22:19 note: shorter bar with the bands outside it.
+- **Owner:** `design/owner.md` 2026-12-21 22:19.
+- **Proof:** sheet rendered and opened.
