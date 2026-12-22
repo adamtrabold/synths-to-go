@@ -28,6 +28,8 @@ Status: **rev 2 (2026-11-22 12:26): floss is a keyless sound module played by a 
 - **All controls in a single plane** (17:58).
 - **One arrangement that sits flat or slightly angled** (19:23): "one arrangement that can either be flat or slightly angled is the best multiple arrangements it can be". No upright pose (labels and knob pointers read one way up). Supersedes 17:58–18:40 pose notes. Also wanted among the concepts (20:46): one that "sits up at an angle with a narrow footprint", "like cathedral at least but without the keyboard", for tables on the go with an external keyboard. Doing it by the case's shape alone, or a folding cover, are his ideas as possibilities, not requirements.
 
+- **Direction (2026-12-22): SILL + bands**, the clear pick, to be refined: SILL's soft slab, flat or ≈10° on a shorter flip-down bar, two bands outside the bar's ends that are the feet and strap the controller (his idea, 2026-12-02 / 12-21).
+
 ## Measurable targets (proposed, to confirm)
 | # | Target | Proposed | Why |
 |---|---|---|---|

@@ -740,3 +740,8 @@ Recorded as: SILL is liked. His idea (a possibility, CLAUDE.md item 5): elastic 
 > I still think sill is the most obvious but maybe the bar that comes out isn’t the full length so the bands can sit outside of them and not intersect
 
 Recorded as: SILL stays the lead shape. His idea (a possibility, CLAUDE.md item 5): the flip-down bar is shorter than full length so the bands sit outside its ends and never cross it. (Round 4's bands concept already had the bar shortened to ≈156 mm between bands at x 30–50 and 230–250.)
+
+## 2026-12-22 (chat, button answer)
+Q: "When you call SILL 'the most obvious', which do you mean?" → **"The clear pick: refine it"**
+
+Recorded as: **SILL + bands is floss's direction.** The team refines it toward a 9 (bands and bar along the back as one designed strip; flush hooks), rather than pushing for a new shape.

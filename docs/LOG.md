@@ -36,3 +36,8 @@ Earlier history is in `git log`, `design/owner.md` and the team notes.
 - **Why:** owner's riff: he sees every round with the director's notes.
 - **Owner:** `design/owner.md` 2026-11-23 00:21, 2026-12-21 22:19.
 - **Proof:** sheet re-rendered and opened; text fits its boxes.
+
+## 2026-12-22 — floss: SILL + bands chosen as the direction
+- **What:** owner answer logged; `floss/REQUIREMENTS.md` direction line added; refinement round starts.
+- **Owner:** `design/owner.md` 2026-12-22 (button answer).
+- **Proof:** records only.
