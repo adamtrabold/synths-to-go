@@ -18,3 +18,9 @@ Earlier history is in `git log`, `design/owner.md` and the team notes.
 - **Why:** one set of working rules across his projects; the 9-only line was out of date.
 - **Owner:** `design/owner.md` 2026-11-23 00:21 (he sees every round); housekeeping `DECISIONS.md` 2026-12-21.
 - **Proof:** housekeeping `check.sh` OK; site build and layout checks in `BUILDING.md` run on a fresh clone.
+
+## 2026-12-21 — floss: owner's SILL + shorter-bar note logged
+- **What:** recorded Adam's 22:19 note in `design/owner.md`; round 5 (SILL with bands outside a shorter bar) started in `floss/design/`.
+- **Why:** he keeps SILL as the lead shape and wants the bands clear of the bar.
+- **Owner:** `design/owner.md` 2026-12-21 22:19.
+- **Proof:** records only.

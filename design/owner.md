@@ -735,3 +735,8 @@ Recorded as: part of this concepting riff: failed/killed ideas are always sketch
 > i like the idea of sill -- you could have elastic bands on the back you could stretch around a controller even to attach them. how might we make it more distinctive?
 
 Recorded as: SILL is liked. His idea (a possibility, CLAUDE.md item 5): elastic bands on the back that stretch around a controller to attach it. Next round: **ways to make SILL more distinctive** while keeping what he likes about it.
+
+## 2026-12-21 22:19 (chat): SILL with bands outside a shorter bar
+> I still think sill is the most obvious but maybe the bar that comes out isn’t the full length so the bands can sit outside of them and not intersect
+
+Recorded as: SILL stays the lead shape. His idea (a possibility, CLAUDE.md item 5): the flip-down bar is shorter than full length so the bands sit outside its ends and never cross it. (Round 4's bands concept already had the bar shortened to ≈156 mm between bands at x 30–50 and 230–250.)
