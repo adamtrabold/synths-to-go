@@ -30,3 +30,9 @@ Earlier history is in `git log`, `design/owner.md` and the team notes.
 - **Why:** Adam's 22:19 note: shorter bar with the bands outside it.
 - **Owner:** `design/owner.md` 2026-12-21 22:19.
 - **Proof:** sheet rendered and opened.
+
+## 2026-12-21 — floss: round 5 scored
+- **What:** director scores on `r5-sketches.png` (SILL + BANDS 8, OUTRIGGERS 6, SLEEVE killed, SILL 7); `scores.md`, `notes/director.md` updated.
+- **Why:** owner's riff: he sees every round with the director's notes.
+- **Owner:** `design/owner.md` 2026-11-23 00:21, 2026-12-21 22:19.
+- **Proof:** sheet re-rendered and opened; text fits its boxes.

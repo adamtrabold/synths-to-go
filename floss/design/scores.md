@@ -284,3 +284,47 @@ Judged from `concepts/r4-sketches.png` (five live rows plus the filled-outline t
 
 ### Did the work change?
 SILL: no, so its score is held. Everything else is new this round.
+
+## Round 5: SILL + BANDS (2026-12-21, director, new seat)
+Judged from `concepts/r5-sketches.png` (all four boxes) and `r5-sill-bands/sketch.png` (flat, tilted, from behind, 3/4 with controller, packed end), plus `r5-sill-bands/how-it-looks-and-feels.md` and the geometry in `r4-rigged/how-it-works.md`.
+
+**Owner, verbatim (2026-12-21 22:19):** "I still think sill is the most obvious but maybe the bar that comes out isn’t the full length so the bands can sit outside of them and not intersect"
+
+**Owner lines:** `concepts/_src/r5_director.json`.
+
+### Scores
+| Concept | Score |
+|---|---|
+| SILL + BANDS | **8** (best of the round) |
+| OUTRIGGERS | **6** (drop) |
+| SLEEVE | killed (I agree: grip and slide want opposite surfaces) |
+| SILL | **7** (lowered from 8 on his words, not on changed work: SILL + BANDS is SILL plus the carry he asked for) |
+
+**No 9s.**
+
+### Likely owner objections
+1. **"You haven't made it more distinctive."** His 12-02 question was how to make SILL more distinctive; this round changes where parts sit, not the outline (visual says so on the sheet). Likely, *unless* "the most obvious" means "the clear pick, refine it". That ambiguity is why SILL + BANDS sits at 8, not 9.
+2. **"That shorter bar was already in round 4."** True: SOLES had the 156 bar between bands at x 30–50 / 230–250. Say it plainly; the sheet now makes it legible ("from behind" view).
+3. **Packed, floss's base sits on the keys** (underside hold, ≈ 1–2 N per key). Possible; still unanswered from round 4.
+4. **Side-tip when tilted ≈ 23 N vs SILL's ≈ 156 N.** Possible at a glance; knob turns are 2–5 N, so ≥ 4× margin. Stated on the sheet; fine.
+5. **The red tabs on the 3/4 read as tags/stickers.** Possible; it's how they're drawn more than the idea.
+
+### Fixes
+**SILL + BANDS (8) → 9 path:**
+1. Compose the back edge as one strip, band | gap | bar | gap | band, spaced from floss's own proportions (PRINCIPLES §2), with the bar's ends rounded to match the band slots. Draw "Only one element of each kind" × rowing (SystemRandom): treat bar and bands as one foot system, not a bar plus straps. Detail, not outline; it earns calm, not thumbnail distinctiveness.
+2. Hooks flush on the front face, drawn as exact small loops, so the player-side signature is two red loops and nothing else.
+3. Owner fork: the underside hold (keys facing floss's base).
+4. Owner fork, first: what "most obvious" means (see question). If "the clear pick, refine it", fixes 1–3 make it a 9 I'd defend. If "still too plain", nothing in this round answers it and the next round needs a front-face move (LEAN-F, never shown to him) or a new principle.
+
+**OUTRIGGERS (6): drop.** Two flip legs instead of one, the bands lose the foot job, stability unchecked by systems, outline unchanged, and it inverts the layout he just described. Rowing's riggers make it a fun read, not a better one. Not worth a systems pass.
+
+**SLEEVE: killed.** Agreed.
+
+**SILL (7):** unchanged; superseded by SILL + BANDS as the reference.
+
+### What keeps blocking a 9 (rounds 2–5)
+Distinctive vs his geometry rules, as round 4 said, but the shape of it has shifted: he has now twice steered *inside* SILL (bands, then bar length) and never responded to the outline-changing options (LEAN, LEAN + SOLES). **Why it keeps happening:** the team is still answering "more distinctive" while his own replies point at refining SILL's details. We don't know which he means, so every round hedges with outline variants he doesn't pick. One question resolves it.
+
+### Did the work change?
+- SILL + BANDS vs round 4 SOLES: geometry identical (156 bar, same band positions). Changed: framed as SILL itself (round 4 fix 1), bands in the family red (fix 2), flush hooks (LEAN + SOLES fix 3), and a "from behind" view that shows his point. Score 7 → 8 rests on those applied fixes plus his choosing SILL, not on new geometry.
+- OUTRIGGERS, SLEEVE: new. SILL: unchanged; lowered on his words.

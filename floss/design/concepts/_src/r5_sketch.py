@@ -297,7 +297,7 @@ KINFO = {
 }
 SILL_TXT = ("round 2 · the reference",
             "280 × 105 × 35 · flat or ≈ 10° on one 236 mm flip-down bar. Calm; you said not distinctive "
-            "enough. Director 8, held.")
+            "enough.")
 
 
 def director():

@@ -812,3 +812,37 @@ I took the seat here. Everything above is history, kept for consistency; I don't
   - If he accepts the flat lean, LEAN + SOLES with the red bands goes up for re-score.
   - If not, systems and visual do LEAN-F + bands, and I re-score.
   - Either way, BAR is dropped; its caps idea is available as the pin's home.
+
+---
+
+# Director handover 4: new seat, round 5 scored (2026-12-21)
+I took the seat here. Everything above is history, kept for consistency; I don't defend its scores.
+
+## Read
+`CLAUDE.md` (now incl. item 6, `docs/HOUSE-RULES.md`: TALK-1 asks questions with buttons), `PRINCIPLES.md`, `floss/REQUIREMENTS.md`, `design/owner.md` 15:15 on, the notes above (handovers 2–3 in full), `scores.md` round 4, `r4-rigged/how-it-works.md`, `r5-sill-bands/how-it-looks-and-feels.md`. **Images opened:** `r5-sketches.png`, `r5-sill-bands/sketch.png`.
+
+## Owner, verbatim (2026-12-21 22:19)
+"I still think sill is the most obvious but maybe the bar that comes out isn’t the full length so the bands can sit outside of them and not intersect"
+
+## Calibration
+- He has now steered inside SILL twice (bands; bar length) and ignored round 4's outline changes (LEAN, LEAN + SOLES, LEAN-F never shown). Read: SILL is the lead.
+- **"Most obvious" is ambiguous**: "the clear pick" vs "the predictable one". This decides whether distinctiveness still gates a 9. Asked as the single question (with buttons, TALK-1).
+- His bar idea was already round 4 geometry (156 bar, bands at 30–50 / 230–250). Tell him plainly.
+
+## Draw (SystemRandom)
+"Only one element of each kind" × rowing → bar and bands as one foot system: the back edge composed as one strip (band | gap | bar | gap | band), spacing from floss's ratio, bar ends rounded to the band slots.
+
+## Scores
+SILL + BANDS 8; OUTRIGGERS 6 (drop); SLEEVE killed; SILL 7 (lowered on his words). Owner lines in `concepts/_src/r5_director.json`.
+
+## What keeps blocking a 9
+The team answers "more distinctive" while his replies refine SILL's details. One question resolves it.
+
+## Open (one at a time, buttons)
+1. **Now:** what "most obvious" means (clear pick → refine; too plain → keep pushing).
+2. Underside hold, keys facing floss's base.
+3. Bands as "stuff" (read yes); end speakers (stale).
+
+## Next
+- "Clear pick": visual redraws SILL + BANDS with fixes 1–2; if he OKs the underside hold, I'd score it 9. Then the handoff, checked against his 12-02 and 12-21 words.
+- "Too plain": a short jam for a front-face move inside his rules (LEAN-F as one option) or a new principle; SILL + BANDS stays the baseline at 8.
